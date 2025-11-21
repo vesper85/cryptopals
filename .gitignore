@@ -1,0 +1,18 @@
+# Rust target directory
+/target/
+
+# children rust target directories
+/**/target/
+
+# Cargo.lock file
+Cargo.lock
+
+# Rust documentation
+/doc/
+
+# IDE specific files
+.idea/
+.vscode/
+
+# Backup files
+*~
